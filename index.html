@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>EventHub | Empowering Student Innovation</title>
+  <meta name="description" content="The premier platform for university students to discover, collaborate, and compete in high-impact tech events. Build your future today."/>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/shared.css"/>
+  <link rel="stylesheet" href="css/landing.css"/>
+</head>
+<body class="bg-background text-on-surface">
+
+<!-- TopNavBar -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-brand">EventHub</a>
+    <div class="nav-links">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#events" class="nav-link">Events</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="btn-ghost" onclick="window.location.href='login.html'">Login</button>
+      <button class="btn-primary" onclick="window.location.href='register.html'">Register Now</button>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span class="material-symbols-outlined">menu</span>
+    </button>
+  </div>
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home" class="mobile-link">Home</a>
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#events" class="mobile-link">Events</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+    <a href="register.html" class="btn-primary" style="text-align:center;margin-top:8px;">Register Now</a>
+  </div>
+</nav>
+
+<main>
+  <!-- Hero Section -->
+  <section class="hero-section" id="home">
+    <div class="hero-bg-blob blob-1"></div>
+    <div class="hero-bg-blob blob-2"></div>
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <span class="hero-badge">
+          <span class="material-symbols-outlined" style="font-size:16px;font-variation-settings:'FILL' 1;">stars</span>
+          #1 Collegiate Event Platform
+        </span>
+        <h1 class="hero-title">
+          Empowering Student<br/><span class="text-primary">Innovation</span>
+        </h1>
+        <p class="hero-subtitle">
+          The premier platform for university students to discover, collaborate, and compete in high-impact tech events. Build your future today.
+        </p>
+        <div class="hero-cta">
+          <button class="btn-primary btn-lg" onclick="window.location.href='register.html'">Register Now</button>
+          <button class="btn-secondary btn-lg" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">Learn More</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">500+</span>
+            <span class="stat-label">Participants</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">8</span>
+            <span class="stat-label">Events</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">₹50K</span>
+            <span class="stat-label">Prize Pool</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-image-wrap">
+          <img class="hero-image animate-float" 
+               src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcM21vkF2bzBT8_3q98HculsJZ85RXERJVacTpbKorLo5dyAq0jytdl9ZfhbZ6RaylreUJf2aiizXXCMi70242aSl5YaXlaHRDmyz_gdMfn3kCnYpWoLapYN2JGt0pAcoW18Mw8GG6nGjPG-2KBX2BtOsE2G_y1f87b7DMPPUvbaz4S3KmCEoZr4hBUppdAH-rQMKkBqz09kXLVF1C7BqT4M3x4uwm2-L6STceFmuREDrFCGUZgYsYAUFax-rYFx15uMv3wnTQ0w" 
+               alt="Students collaborating in a high-tech lab"/>
+        </div>
+        <div class="blob-decoration dec-1"></div>
+        <div class="blob-decoration dec-2"></div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- Upcoming Event Highlight -->
+  <section class="section bg-surface-low" id="events">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Featured Opportunity</span>
+        <h2 class="section-title">Upcoming Major Event</h2>
+      </div>
+      <div class="event-featured reveal">
+        <div class="event-featured-info">
+          <div class="event-badge">
+            <span class="material-symbols-outlined" style="font-size:18px;font-variation-settings:'FILL' 1;">stars</span>
+            Featured Tech Summit
+          </div>
+          <h3 class="event-name">TechSymposium 2026</h3>
+          <p class="event-desc">The biggest inter-collegiate technical symposium focusing on AI, Sustainability, and FinTech. Join 500+ participants from across the country.</p>
+          <div class="event-meta-grid">
+            <div class="event-meta-item">
+              <span class="material-symbols-outlined text-primary">calendar_today</span>
+              <div>
+                <p class="meta-label">Date</p>
+                <p class="meta-value">Oct 25, 2026</p>
+              </div>
+            </div>
+            <div class="event-meta-item">
+              <span class="material-symbols-outlined text-primary">schedule</span>
+              <div>
+                <p class="meta-label">Time</p>
+                <p class="meta-value">10:00 AM</p>
+              </div>
+            </div>
+            <div class="event-meta-item">
+              <span class="material-symbols-outlined text-primary">location_on</span>
+              <div>
+                <p class="meta-label">Venue</p>
+                <p class="meta-value">Main Auditorium</p>
+              </div>
+            </div>
+            <div class="event-meta-item">
+              <span class="material-symbols-outlined text-primary">payments</span>
+              <div>
+                <p class="meta-label">Prize Pool</p>
+                <p class="meta-value text-secondary font-bold">₹50,000</p>
+              </div>
+            </div>
+          </div>
+          <div class="event-actions">
+            <button class="btn-primary btn-lg" onclick="window.location.href='register.html'">Secure Your Spot</button>
+            <span class="deadline-badge">
+              <span class="material-symbols-outlined">timer</span>
+              Deadline: Oct 20
+            </span>
+          </div>
+        </div>
+        <div class="event-featured-image">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4HDh0SLa-cvOt1ZAXxzb8XAKg-qf7n0BeHRPR4zsWa8HT-LmsCHkJiataG6AgphFXTWFW5ilmAzpal6P7amDf6wfUtuKbDZkHZ403AQL1QSyrVYrohp1bVNlTH0oTF9Z1fbOzNz35mY8vEQkrvRVDrnNwpgclpqBRvlBVrMuDWvi3u19IaN6-koS2s8P33tLBVun122bdIMZoFafq-14fEazBtg9U6ogsKYXfjg3Gg4u8o5cjb5DdgrjklFtlpArI6FOjkZAfaA" alt="TechSymposium 2026 auditorium"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Join Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Why Join EventHub?</h2>
+        <p class="section-subtitle">We provide more than just registration. We build the infrastructure for your collegiate success and career growth.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon bg-primary-soft">
+            <span class="material-symbols-outlined text-primary">hub</span>
+          </div>
+          <h4 class="feature-title">Networking</h4>
+          <p class="feature-desc">Connect with industry leaders, expert mentors, and like-minded peers from various departments.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon bg-secondary-soft">
+            <span class="material-symbols-outlined text-secondary">auto_stories</span>
+          </div>
+          <h4 class="feature-title">Learning</h4>
+          <p class="feature-desc">Access exclusive workshops, masterclasses, and hands-on sessions during every event.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon bg-tertiary-soft">
+            <span class="material-symbols-outlined text-tertiary">emoji_events</span>
+          </div>
+          <h4 class="feature-title">Prizes</h4>
+          <p class="feature-desc">Win significant cash rewards, tech gadgets, and potential internship opportunities at top firms.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon bg-surface-high">
+            <span class="material-symbols-outlined">workspace_premium</span>
+          </div>
+          <h4 class="feature-title">Certification</h4>
+          <p class="feature-desc">Receive university-recognized digital certificates to boost your LinkedIn profile and resume.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section bg-surface-low">
+    <div class="container container-narrow">
+      <div class="section-header reveal">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button class="faq-toggle" onclick="toggleFaq(this)">
+            <span>Who can participate in EventHub events?</span>
+            <span class="material-symbols-outlined faq-icon">expand_more</span>
+          </button>
+          <div class="faq-content">
+            All currently enrolled undergraduate and postgraduate students from registered universities are eligible to participate.
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-toggle" onclick="toggleFaq(this)">
+            <span>Are team registrations allowed?</span>
+            <span class="material-symbols-outlined faq-icon">expand_more</span>
+          </button>
+          <div class="faq-content">
+            Yes, most of our hackathons and symposiums encourage teams of 2–4 members. You can create a team during the registration process.
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-toggle" onclick="toggleFaq(this)">
+            <span>How do I receive my prize money?</span>
+            <span class="material-symbols-outlined faq-icon">expand_more</span>
+          </button>
+          <div class="faq-content">
+            Prize distributions are handled directly through the University Finance Department via bank transfer within 14 working days of the event conclusion.
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-toggle" onclick="toggleFaq(this)">
+            <span>Is there a registration fee?</span>
+            <span class="material-symbols-outlined faq-icon">expand_more</span>
+          </button>
+          <div class="faq-content">
+            Most events on EventHub are free for registered students. Certain premium workshops may have a nominal fee which will be clearly displayed on the event page.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h2 class="section-title text-left">Get in Touch</h2>
+          <p class="section-subtitle text-left">Have questions about an event or need technical support? Our student success team is here to help.</p>
+          <div class="contact-methods">
+            <div class="contact-method">
+              <div class="contact-icon">
+                <span class="material-symbols-outlined text-primary">mail</span>
+              </div>
+              <div>
+                <p class="contact-method-title">Email Support</p>
+                <p class="contact-method-value">support@eventhub.edu</p>
+              </div>
+            </div>
+            <div class="contact-method">
+              <div class="contact-icon">
+                <span class="material-symbols-outlined text-primary">location_on</span>
+              </div>
+              <div>
+                <p class="contact-method-title">Office Location</p>
+                <p class="contact-method-value">Student Union Building, Floor 2<br/>University Innovation Hub</p>
+              </div>
+            </div>
+            <div class="contact-method">
+              <div class="contact-icon">
+                <span class="material-symbols-outlined text-primary">phone</span>
+              </div>
+              <div>
+                <p class="contact-method-title">Phone</p>
+                <p class="contact-method-value">+1 (555) 000-1234</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-card reveal">
+          <form id="contactForm" class="contact-form">
+            <div class="form-row">
+              <div class="input-group">
+                <input class="floating-input" id="c_name" placeholder=" " type="text"/>
+                <label class="floating-label" for="c_name">Full Name</label>
+              </div>
+              <div class="input-group">
+                <input class="floating-input" id="c_email" placeholder=" " type="email"/>
+                <label class="floating-label" for="c_email">Email Address</label>
+              </div>
+            </div>
+            <div class="input-group">
+              <input class="floating-input" id="c_subject" placeholder=" " type="text"/>
+              <label class="floating-label" for="c_subject">Subject</label>
+            </div>
+            <div class="input-group">
+              <textarea class="floating-input" id="c_message" placeholder=" " rows="4"></textarea>
+              <label class="floating-label" for="c_message">Message</label>
+            </div>
+            <button class="btn-primary w-full" type="submit">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">EventHub</div>
+        <p class="footer-tagline">Elevating the student experience through organized competition and professional networking.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Support</a>
+        <a href="#contact">Contact Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 EventHub Collegiate. All rights reserved.</p>
+      <div class="footer-social">
+        <a href="#" class="social-icon"><span class="material-symbols-outlined">share</span></a>
+        <a href="#" class="social-icon"><span class="material-symbols-outlined">group</span></a>
+        <a href="#" class="social-icon"><span class="material-symbols-outlined">rss_feed</span></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- FAB -->
+<button class="fab" onclick="window.location.href='register.html'" title="Register Now">
+  <span class="material-symbols-outlined">add</span>
+</button>
+
+<script src="js/main.js"></script>
+<script src="js/landing.js"></script>
+</body>
+</html>

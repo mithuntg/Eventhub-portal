@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Register | EventHub</title>
+  <meta name="description" content="Create your EventHub account to start managing and participating in campus events."/>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/shared.css"/>
+  <link rel="stylesheet" href="css/register.css"/>
+</head>
+<body class="bg-background text-on-surface register-page">
+
+<main class="register-main">
+  <!-- Background blobs -->
+  <div class="atm-blob atm-blob-1"></div>
+  <div class="atm-blob atm-blob-2"></div>
+
+  <div class="register-wrapper">
+    <!-- Brand Anchor -->
+    <div class="register-brand">
+      <a href="index.html" class="brand-logo">EventHub</a>
+      <p class="brand-tagline">Create your account to start managing campus events.</p>
+    </div>
+
+    <!-- Registration Card -->
+    <div class="card register-card">
+      <form class="register-form" id="registrationForm">
+        <h2 class="form-title">Create Account</h2>
+
+        <!-- Name & DOB -->
+        <div class="form-row">
+          <div class="input-group">
+            <input class="floating-input" id="full_name" placeholder=" " required type="text"/>
+            <label class="floating-label" for="full_name">Full Name</label>
+          </div>
+          <div class="input-group">
+            <input class="floating-input" id="dob" placeholder=" " required type="date"/>
+            <label class="floating-label" for="dob">Date of Birth</label>
+          </div>
+        </div>
+
+        <!-- Register Number & Email -->
+        <div class="form-row">
+          <div class="input-group">
+            <input class="floating-input" id="reg_no" placeholder=" " required type="text"/>
+            <label class="floating-label" for="reg_no">Register Number</label>
+          </div>
+          <div class="input-group">
+            <input class="floating-input" id="email" placeholder=" " required type="email"/>
+            <label class="floating-label" for="email">Email Address</label>
+          </div>
+        </div>
+
+        <!-- Phone & College -->
+        <div class="form-row">
+          <div class="input-group">
+            <input class="floating-input" id="phone" placeholder=" " required type="tel"/>
+            <label class="floating-label" for="phone">Phone Number</label>
+          </div>
+          <div class="input-group">
+            <input class="floating-input" id="college" placeholder=" " required type="text"/>
+            <label class="floating-label" for="college">College Name</label>
+          </div>
+        </div>
+
+        <!-- Department, Year & Gender -->
+        <div class="form-row-3">
+          <div class="input-group">
+            <input class="floating-input" id="dept" placeholder=" " required type="text"/>
+            <label class="floating-label" for="dept">Department</label>
+          </div>
+          <div class="input-group select-group">
+            <select class="floating-input select-input" id="year" required>
+              <option disabled hidden selected value=""></option>
+              <option value="1">1st Year</option>
+              <option value="2">2nd Year</option>
+              <option value="3">3rd Year</option>
+              <option value="4">4th Year</option>
+            </select>
+            <label class="floating-label label-up" for="year">Year</label>
+            <span class="material-symbols-outlined select-arrow">expand_more</span>
+          </div>
+          <div class="input-group select-group">
+            <select class="floating-input select-input" id="gender" required>
+              <option disabled hidden selected value=""></option>
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+              <option value="other">Other</option>
+            </select>
+            <label class="floating-label label-up" for="gender">Gender</label>
+            <span class="material-symbols-outlined select-arrow">expand_more</span>
+          </div>
+        </div>
+
+        <!-- Passwords -->
+        <div class="form-row">
+          <div class="input-group">
+            <input class="floating-input" id="password" placeholder=" " required type="password"/>
+            <label class="floating-label" for="password">Password</label>
+          </div>
+          <div class="input-group">
+            <input class="floating-input" id="confirm_password" placeholder=" " required type="password"/>
+            <label class="floating-label" for="confirm_password">Confirm Password</label>
+          </div>
+        </div>
+
+        <!-- Submit -->
+        <button class="btn-primary btn-submit" id="submitBtn" type="submit">
+          Register
+          <span class="material-symbols-outlined">arrow_forward</span>
+        </button>
+
+        <!-- Divider -->
+        <div class="divider">
+          <div class="divider-line"></div>
+          <span class="divider-text">OR</span>
+          <div class="divider-line"></div>
+        </div>
+
+        <!-- Google -->
+        <button class="btn-google" type="button">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwzFPuAdvpxnGeN4UkFIyZTufgLd0879I-NZfpDhERVqFgT39mFNUZZr39yXChvyGEiE2SRO4LjVgX_cfU409emyNX8XnsV0cu132r5H0cHqCJw3Bk2S7VdSmnW16x9d4DUkJCCWVG31ImiLSrZROAzn1OPleHQkVKlaaz7dHj4fPsSy1sygnKTKrHVFEXV8q4MYPthDWFB9HnHMraadnd8kzN7gGvfrvJo2QSkHB5P0L38z5pk1KBO3HZd_GNpnp33bRQlfTMTA" alt="Google logo" width="22" height="22"/>
+          Continue with Google
+        </button>
+      </form>
+
+      <p class="login-link">
+        Already have an account?
+        <a href="login.html" class="link-primary">Login</a>
+      </p>
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="footer-minimal">
+  <div class="container footer-minimal-inner">
+    <span>© 2026 EventHub Collegiate. All rights reserved.</span>
+    <div class="footer-minimal-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Support</a>
+      <a href="#">Terms</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://www.gstatic.com/firebasejs/10.9.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.9.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/main.js"></script>
+<script src="js/register.js"></script>
+</body>
+</html>

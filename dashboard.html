@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>My Dashboard | EventHub</title>
+  <meta name="description" content="Your personal EventHub dashboard showing registered events and upcoming activities."/>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/shared.css"/>
+  <link rel="stylesheet" href="css/dashboard.css"/>
+</head>
+<body class="bg-background text-on-surface">
+
+<!-- Top Navigation -->
+<header class="dash-header" id="dashHeader">
+  <div class="dash-header-inner">
+    <a href="index.html" class="nav-brand">EventHub</a>
+    <nav class="dash-nav">
+      <a href="#" class="dash-nav-link">Events</a>
+      <a href="#" class="dash-nav-link">Schedule</a>
+      <a href="#" class="dash-nav-link">Departments</a>
+      <a href="#" class="dash-nav-link active">My Registrations</a>
+    </nav>
+    <div class="dash-header-actions">
+      <button class="icon-btn" id="notifBtn" title="Notifications">
+        <span class="material-symbols-outlined">notifications</span>
+      </button>
+      <div class="user-avatar">
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsXszcie9Jd465Pba7QReeb_4NIPJoBm7gFV3Ht2oEsVMLFY6W5-b4o-wtspubQM6gsjdhIlyjS7OVXlQmn5gsJQeFs8lNcdg3qOwfwHl1RWIr-d6FmqMKPX9g8tDfLGJVe2twI2daWN2ZZTgneOcKA714hhmudcZmvp37COpv8EbRbGyHgeeZzX758At6omug4AUZmYYIzVOuhcpArymgKCE3IfJdsdVODYkjyHtFMUxmZ1cwdfpXhskGtXg1l-yqDhgTjEXIYA" alt="Alex Johnson"/>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="dash-main">
+  <!-- Welcome Banner -->
+  <section class="dash-welcome">
+    <div>
+      <h1 class="dash-welcome-title">Hello, Alex! 👋</h1>
+      <p class="dash-welcome-sub">Welcome back to your collegiate event dashboard.</p>
+    </div>
+    <div class="success-badge">
+      <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">check_circle</span>
+      Registration Successful
+    </div>
+  </section>
+
+  <!-- Dashboard Grid -->
+  <div class="dash-grid">
+    <!-- Sidebar -->
+    <aside class="dash-sidebar">
+      <!-- Profile Card -->
+      <div class="card profile-card">
+        <div class="profile-avatar-wrap">
+          <img class="profile-avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzoHvWvkiHU94LEO4Jc7-CJby3qOQD6TDG1hrfsXNvTT-CfhWhEaPRwaKLogZ35b1wjVYCxXBorCjVs1fClLQp0Qh5B5q-xfSdI0hZd9hD9bXwvRNXXKa7e5J5eEdPufylJsrH2CO170fY2iP4bfAfC8VRNXCds2JtcBymtttp0ZgRPVdT-RMzMLEOPqYdF7WqI-Ah1yRGjwCu7mFTjRUUoyaJDCP3YwHpU4BVyvBx_79yHE8oJiIwRB4PAdbntITINOPX4yJvKw" alt="Alex Johnson"/>
+        </div>
+        <h2 class="profile-name">Alex Johnson</h2>
+        <p class="profile-dept">Computer Science | Junior Year</p>
+        <div class="profile-meta">
+          <div class="profile-meta-row">
+            <span>ID Number</span>
+            <strong>#STU-88291</strong>
+          </div>
+          <div class="profile-meta-row">
+            <span>Credits Earned</span>
+            <strong>12.5 pts</strong>
+          </div>
+          <div class="profile-meta-row">
+            <span>Events Joined</span>
+            <strong>3</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Countdown Card -->
+      <div class="card countdown-card">
+        <div class="countdown-grid-bg"></div>
+        <h3 class="countdown-label">Time until Kickoff</h3>
+        <div class="countdown-timer" id="countdown">
+          <div class="countdown-unit">
+            <span class="countdown-num" id="cd-days">04</span>
+            <span class="countdown-unit-label">Days</span>
+          </div>
+          <span class="countdown-sep">:</span>
+          <div class="countdown-unit">
+            <span class="countdown-num" id="cd-hrs">18</span>
+            <span class="countdown-unit-label">Hrs</span>
+          </div>
+          <span class="countdown-sep">:</span>
+          <div class="countdown-unit">
+            <span class="countdown-num" id="cd-min">42</span>
+            <span class="countdown-unit-label">Min</span>
+          </div>
+          <span class="countdown-sep">:</span>
+          <div class="countdown-unit">
+            <span class="countdown-num" id="cd-sec">00</span>
+            <span class="countdown-unit-label">Sec</span>
+          </div>
+        </div>
+        <p class="countdown-event-name">TechSymposium 2026</p>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="dash-content">
+      <!-- Event Card -->
+      <div class="card event-detail-card">
+        <div class="event-hero-img">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjHC8nQ7RTk0VXGb3lzQzFAehkeQjoe0Blu2_9wQOUZ8bWLD93Zwme-nw1DPyhic8LV6tW_9IwbFZgNeTBiHTZEbkmlQIh7Ofm-6i5vSU_ei1rPuEaF70s7eY2JcxIcnMWEuxo7ZA1jp4kn0A2FQjrLCDLHw2SBUoDexESNOtgyU1X-xD3C0ymt_0XzndLjDSoDs3x08gJavn_c2WBhXd-gjTsy2U45rXpkPUx3WdTC48wyeiPBtRJ-ZkZ83LgNmhevlfYkVnxmQ" alt="TechSymposium 2026"/>
+          <span class="event-badge upcoming-badge">Upcoming Event</span>
+        </div>
+        <div class="event-detail-body">
+          <div class="event-detail-header">
+            <div>
+              <h2 class="event-detail-title">TechSymposium 2026</h2>
+              <div class="event-detail-meta">
+                <span class="meta-chip"><span class="material-symbols-outlined">calendar_today</span>Oct 24, 2026</span>
+                <span class="meta-chip"><span class="material-symbols-outlined">schedule</span>09:00 AM – 05:00 PM</span>
+                <span class="meta-chip"><span class="material-symbols-outlined">location_on</span>VCK Auditorium</span>
+              </div>
+            </div>
+            <div class="event-prize">
+              <span class="prize-label">Prize Pool</span>
+              <span class="prize-amount">₹50,000</span>
+            </div>
+          </div>
+
+          <div class="event-detail-cols">
+            <div class="event-desc-col">
+              <h3 class="col-label">Description</h3>
+              <p>TechSymposium 2026 is the university's premier technology showcase, bringing together bright minds from all engineering disciplines. This year's focus is on Artificial Intelligence and Sustainable Infrastructure. Join Dr Rajendiran M and a panel of industry experts for a day of keynote speeches, competitive hackathons, and innovative project demonstrations.</p>
+            </div>
+            <div class="event-coordinator-col">
+              <h3 class="col-label">Coordinator</h3>
+              <div class="coordinator-card">
+                <img class="coordinator-avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEGPoAt_GuKHgrvDHrP3GHaV3oBHsn2dqkGA7Z1W9yRYY8S5Px_r59qXacAFaKTuu6CTtjOlQXnuL_e6b9rZeYrux87sd0SUrAEwrKGH8JBIjXRO90apebDlyzWYhe4bTBF7TvLilZRDT-ufykZcTnEDvFsZkcdsyeOiKPvAP1TwBcdJ5NdNEQD2mhvnQBjw0k6APYs9YZQ35ixTWtmsGMJ96B4b0goKwQ7hRj6L_6cTXrRUWjhAGvj4ty36AtoDqPAP-N4W90KQ" alt="Dr Rajendiran M"/>
+                <div>
+                  <p class="coordinator-name">Dr Rajendiran M</p>
+                  <p class="coordinator-role">Dept. Head, AIDS</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event-detail-footer">
+            <button class="btn-primary">
+              <span class="material-symbols-outlined">download</span>
+              Download Registration Pass
+            </button>
+            <button class="btn-secondary">
+              <span class="material-symbols-outlined">mail</span>
+              Contact Organizer
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats Row -->
+      <div class="dash-stats-row">
+        <div class="card stat-card">
+          <div class="stat-icon stat-icon-tertiary">
+            <span class="material-symbols-outlined">groups</span>
+          </div>
+          <div>
+            <span class="stat-big">142</span>
+            <span class="stat-sub">Attendees Registered</span>
+          </div>
+        </div>
+        <div class="card stat-card">
+          <div class="stat-icon stat-icon-secondary">
+            <span class="material-symbols-outlined">workspace_premium</span>
+          </div>
+          <div>
+            <span class="stat-big">Level 4</span>
+            <span class="stat-sub">Your Participation Rank</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="footer-minimal">
+  <div class="container footer-minimal-inner">
+    <div>
+      <span class="footer-brand-sm">EventHub</span>
+      <p class="footer-minimal-tagline">Empowering collegiate excellence through seamless organization.</p>
+    </div>
+    <div class="footer-minimal-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Support</a>
+      <a href="#">Contact Us</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://www.gstatic.com/firebasejs/10.9.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.9.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/main.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

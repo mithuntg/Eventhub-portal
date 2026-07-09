@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Admin Login | EventHub</title>
+  <meta name="description" content="Secure admin login for EventHub management portal."/>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/shared.css"/>
+  <link rel="stylesheet" href="css/admin-login.css"/>
+</head>
+<body class="bg-surface text-on-surface admin-login-page">
+
+<main class="admin-login-main">
+  <div class="admin-login-card">
+    <!-- Side Illustration -->
+    <div class="admin-login-side">
+      <div class="admin-side-image">
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxCxyxhtSF-LstHy3k19Ny8YLfC6rJ0G0lkoxIc-K2Q7_6UrKfK2jcdS9YENj_SibWu0P4Ks8jFaFpA5d8MNfBpch0gOymDRfKZ-UxEbriLVt_al7HAH6qGlchKuJHtnUrXhYe7OFIsrjoofV0srFAWUU7A3dG_yhUM5QNzY4KcxWM7x4HxF1-zo9E26xwP1MBaUEJMiYbSMI2d1p3gbLx5WPNKROo-lObZzVSaun85YBQeh6LsYfSeJyb2QEiQRxxpdnu0s89gQ" alt="Secure server illustration"/>
+      </div>
+      <h2 class="admin-side-title">Secure Access</h2>
+      <p class="admin-side-desc">Manage the EventHub ecosystem with collegiate-grade security and professional management tools.</p>
+      <div class="admin-side-features">
+        <div class="side-feature">
+          <span class="material-symbols-outlined text-primary" style="font-variation-settings:'FILL' 1;">shield</span>
+          <span>End-to-end encrypted</span>
+        </div>
+        <div class="side-feature">
+          <span class="material-symbols-outlined text-secondary" style="font-variation-settings:'FILL' 1;">monitoring</span>
+          <span>Real-time monitoring</span>
+        </div>
+        <div class="side-feature">
+          <span class="material-symbols-outlined text-primary" style="font-variation-settings:'FILL' 1;">manage_accounts</span>
+          <span>Role-based access control</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Login Form -->
+    <div class="admin-login-form-wrap">
+      <div class="admin-login-header">
+        <div class="admin-brand-row">
+          <span class="material-symbols-outlined text-primary admin-brand-icon" style="font-variation-settings:'FILL' 1;">admin_panel_settings</span>
+          <h1 class="admin-brand-name">EventHub Admin</h1>
+        </div>
+        <p class="admin-login-subtitle">Welcome back. Please sign in to your administrative dashboard.</p>
+      </div>
+
+      <form class="admin-form" id="loginForm" onsubmit="handleAdminLogin(event)">
+        <div class="input-group">
+          <input class="floating-input" id="adminId" name="adminId" placeholder=" " type="text"/>
+          <label class="floating-label" for="adminId">Admin ID</label>
+        </div>
+        <div class="input-group password-group">
+          <input class="floating-input" id="password" name="password" placeholder=" " type="password"/>
+          <label class="floating-label" for="password">Password</label>
+          <button class="password-toggle" type="button" id="togglePass">
+            <span class="material-symbols-outlined">visibility</span>
+          </button>
+        </div>
+        <div class="admin-form-actions">
+          <button class="btn-primary btn-admin-login" type="submit" id="adminLoginBtn">
+            <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">lock_open</span>
+            Login to Dashboard
+          </button>
+          <a href="#" class="link-primary forgot-link">Forgot Password?</a>
+        </div>
+      </form>
+
+      <div class="admin-disclaimer">
+        <span class="material-symbols-outlined">info</span>
+        <p>Authorized Personnel Only.<br/>Access to this system is monitored and recorded.</p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="footer-minimal">
+  <div class="container footer-minimal-inner">
+    <span class="footer-brand-sm">EventHub</span>
+    <span>© 2026 EventHub Collegiate. All rights reserved.</span>
+    <div class="footer-minimal-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Support</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://www.gstatic.com/firebasejs/10.9.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.9.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/main.js"></script>
+<script src="js/admin-login.js"></script>
+</body>
+</html>

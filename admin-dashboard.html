@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Admin Dashboard | EventHub</title>
+  <meta name="description" content="EventHub administrative portal - manage events, users, and registrations."/>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/shared.css"/>
+  <link rel="stylesheet" href="css/admin-dashboard.css"/>
+</head>
+<body class="text-on-surface admin-body">
+
+<!-- Sidebar -->
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-brand">
+    <a href="index.html" class="sidebar-logo">EventHub</a>
+    <p class="sidebar-portal-label">Admin Portal</p>
+  </div>
+  <nav class="sidebar-nav">
+    <a href="#" class="sidebar-link active" data-section="overview">
+      <span class="material-symbols-outlined">dashboard</span>
+      <span>Dashboard</span>
+    </a>
+    <a href="#" class="sidebar-link" data-section="users">
+      <span class="material-symbols-outlined">group</span>
+      <span>Registered Users</span>
+    </a>
+    <a href="#" class="sidebar-link" data-section="events">
+      <span class="material-symbols-outlined">event_available</span>
+      <span>Event Management</span>
+    </a>
+    <a href="#" class="sidebar-link" data-section="settings">
+      <span class="material-symbols-outlined">settings</span>
+      <span>Settings</span>
+    </a>
+  </nav>
+  <button class="btn-primary sidebar-create-btn" id="createEventBtn">
+    <span class="material-symbols-outlined">add</span>
+    <span>Create Event</span>
+  </button>
+  <div class="sidebar-footer">
+    <a href="admin-login.html" class="sidebar-logout">
+      <span class="material-symbols-outlined">logout</span>
+      <span>Logout</span>
+    </a>
+  </div>
+</aside>
+
+<!-- Main Content -->
+<main class="admin-main">
+  <!-- Top Bar -->
+  <header class="admin-topbar">
+    <div class="admin-search-wrap">
+      <span class="material-symbols-outlined search-icon">search</span>
+      <input class="admin-search" id="adminSearch" placeholder="Search data, users, or events..." type="text"/>
+    </div>
+    <div class="admin-topbar-actions">
+      <button class="icon-btn notif-btn" id="adminNotifBtn">
+        <span class="material-symbols-outlined">notifications</span>
+        <span class="notif-dot"></span>
+      </button>
+      <div class="admin-user-info">
+        <div class="admin-user-text">
+          <p class="admin-user-name">Admin User</p>
+          <p class="admin-user-role">Super Administrator</p>
+        </div>
+        <img class="admin-avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSi-lqZT1RLFYan-nlEsneM0wMIBj1jn_N2LBTZVlIZ7LinBXxaI9NhVckvUgnFzwZkluXj-eAPLQ-ZG7ydlBgwS5uNvFOiZWVzu1xG-B_CnTblMtGwnjL-0oTrfn36mDSET5Te9oHTqnF2a9N0Bs-kIorEiLhjEK0gznkUQw9F2DA9SwgIOZ-dK2YUoLZ7EtOTrX_BvERmQN1S3nHn2hfddziawjNpbhDwBQeXO-9t7cm6NkaXg7mcG_tgr7PXpBkKVPsJThXtw" alt="Admin"/>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Canvas -->
+  <div class="admin-canvas">
+    <!-- Welcome -->
+    <section class="admin-welcome">
+      <div>
+        <h2 class="admin-page-title">Administrative Overview</h2>
+        <p class="admin-page-sub">Real-time statistics for the 2026 Collegiate Event Season.</p>
+      </div>
+      <div class="admin-date-badge">
+        <span class="material-symbols-outlined">calendar_today</span>
+        <span id="currentDate">July 7, 2026</span>
+      </div>
+    </section>
+
+    <!-- Stats Grid -->
+    <section class="admin-stats-grid">
+      <div class="admin-stat-card">
+        <div class="admin-stat-icon icon-primary">
+          <span class="material-symbols-outlined">assignment_ind</span>
+        </div>
+        <div>
+          <p class="admin-stat-label">Total Registrations</p>
+          <p class="admin-stat-value" data-target="1240">0</p>
+        </div>
+        <span class="admin-stat-trend trend-up">
+          <span class="material-symbols-outlined">trending_up</span>+12%
+        </span>
+      </div>
+      <div class="admin-stat-card">
+        <div class="admin-stat-icon icon-secondary">
+          <span class="material-symbols-outlined">today</span>
+        </div>
+        <div>
+          <p class="admin-stat-label">Today's Registrations</p>
+          <p class="admin-stat-value" data-target="45">0</p>
+        </div>
+        <span class="admin-stat-trend trend-up">
+          <span class="material-symbols-outlined">trending_up</span>+5
+        </span>
+      </div>
+      <div class="admin-stat-card">
+        <div class="admin-stat-icon icon-tertiary">
+          <span class="material-symbols-outlined">event</span>
+        </div>
+        <div>
+          <p class="admin-stat-label">Total Events</p>
+          <p class="admin-stat-value" data-target="8">0</p>
+        </div>
+        <span class="admin-stat-trend trend-neutral">
+          <span class="material-symbols-outlined">remove</span>No change
+        </span>
+      </div>
+      <div class="admin-stat-card">
+        <div class="admin-stat-icon icon-blue">
+          <span class="material-symbols-outlined">group</span>
+        </div>
+        <div>
+          <p class="admin-stat-label">Active Users</p>
+          <p class="admin-stat-value" data-target="980">0</p>
+        </div>
+        <span class="admin-stat-trend trend-up">
+          <span class="material-symbols-outlined">trending_up</span>+8%
+        </span>
+      </div>
+    </section>
+
+    <!-- Users Table -->
+    <section class="admin-table-section">
+      <div class="table-header">
+        <h3 class="table-title">Registered Users</h3>
+        <div class="table-actions">
+          <div class="table-search-wrap">
+            <span class="material-symbols-outlined table-search-icon">search</span>
+            <input class="table-search" id="tableSearch" placeholder="Search users..." type="text"/>
+          </div>
+          <button class="icon-btn" title="Filter"><span class="material-symbols-outlined">filter_list</span></button>
+          <button class="icon-btn" title="Export"><span class="material-symbols-outlined">file_download</span></button>
+        </div>
+      </div>
+      <div class="table-overflow">
+        <table class="admin-table" id="usersTable">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Name</th>
+              <th>Reg No</th>
+              <th>Department</th>
+              <th>Phone</th>
+              <th>Status</th>
+              <th class="text-center">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="usersTableBody">
+            <tr>
+              <td class="table-id">#EH-8821</td>
+              <td class="font-bold">Alex Thompson</td>
+              <td>REG/2026/004</td>
+              <td>Computer Science</td>
+              <td>+1 (555) 012-3456</td>
+              <td><span class="status-badge status-active"><span class="status-dot"></span>Active</span></td>
+              <td><div class="table-row-actions">
+                <button class="row-action-btn view-btn" title="View"><span class="material-symbols-outlined">visibility</span></button>
+                <button class="row-action-btn edit-btn" title="Edit"><span class="material-symbols-outlined">edit</span></button>
+                <button class="row-action-btn delete-btn" title="Delete"><span class="material-symbols-outlined">delete</span></button>
+              </div></td>
+            </tr>
+            <tr>
+              <td class="table-id">#EH-8822</td>
+              <td class="font-bold">Sarah Chen</td>
+              <td>REG/2026/015</td>
+              <td>Digital Arts</td>
+              <td>+1 (555) 987-6543</td>
+              <td><span class="status-badge status-pending"><span class="status-dot"></span>Pending</span></td>
+              <td><div class="table-row-actions">
+                <button class="row-action-btn view-btn" title="View"><span class="material-symbols-outlined">visibility</span></button>
+                <button class="row-action-btn edit-btn" title="Edit"><span class="material-symbols-outlined">edit</span></button>
+                <button class="row-action-btn delete-btn" title="Delete"><span class="material-symbols-outlined">delete</span></button>
+              </div></td>
+            </tr>
+            <tr>
+              <td class="table-id">#EH-8823</td>
+              <td class="font-bold">Marcus Miller</td>
+              <td>REG/2026/009</td>
+              <td>Business Admin</td>
+              <td>+1 (555) 234-5678</td>
+              <td><span class="status-badge status-active"><span class="status-dot"></span>Active</span></td>
+              <td><div class="table-row-actions">
+                <button class="row-action-btn view-btn" title="View"><span class="material-symbols-outlined">visibility</span></button>
+                <button class="row-action-btn edit-btn" title="Edit"><span class="material-symbols-outlined">edit</span></button>
+                <button class="row-action-btn delete-btn" title="Delete"><span class="material-symbols-outlined">delete</span></button>
+              </div></td>
+            </tr>
+            <tr>
+              <td class="table-id">#EH-8824</td>
+              <td class="font-bold">Priya Sharma</td>
+              <td>REG/2026/022</td>
+              <td>Electrical Eng.</td>
+              <td>+1 (555) 345-6789</td>
+              <td><span class="status-badge status-active"><span class="status-dot"></span>Active</span></td>
+              <td><div class="table-row-actions">
+                <button class="row-action-btn view-btn" title="View"><span class="material-symbols-outlined">visibility</span></button>
+                <button class="row-action-btn edit-btn" title="Edit"><span class="material-symbols-outlined">edit</span></button>
+                <button class="row-action-btn delete-btn" title="Delete"><span class="material-symbols-outlined">delete</span></button>
+              </div></td>
+            </tr>
+            <tr>
+              <td class="table-id">#EH-8825</td>
+              <td class="font-bold">James Lee</td>
+              <td>REG/2026/031</td>
+              <td>Mechanical Eng.</td>
+              <td>+1 (555) 456-7890</td>
+              <td><span class="status-badge status-inactive"><span class="status-dot"></span>Inactive</span></td>
+              <td><div class="table-row-actions">
+                <button class="row-action-btn view-btn" title="View"><span class="material-symbols-outlined">visibility</span></button>
+                <button class="row-action-btn edit-btn" title="Edit"><span class="material-symbols-outlined">edit</span></button>
+                <button class="row-action-btn delete-btn" title="Delete"><span class="material-symbols-outlined">delete</span></button>
+              </div></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="table-footer">
+        <p>Showing 1–5 of 1,240 Users</p>
+        <div class="pagination">
+          <button class="page-btn" id="prevPage" disabled>Previous</button>
+          <button class="page-btn page-btn-active" id="page1">1</button>
+          <button class="page-btn" id="page2">2</button>
+          <button class="page-btn" id="page3">3</button>
+          <button class="page-btn" id="nextPage">Next</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Event Configuration -->
+    <section class="admin-event-section">
+      <div class="event-config-card card">
+        <div class="event-config-header">
+          <h3 class="table-title">Event Configuration</h3>
+          <span class="material-symbols-outlined text-primary cursor-help" title="Edit and manage your current event">info</span>
+        </div>
+        <form class="event-config-form" id="eventConfigForm">
+          <div class="form-row">
+            <div class="input-group">
+              <input class="floating-input" id="event_name" placeholder=" " type="text" value="Annual Tech Symposium 2026"/>
+              <label class="floating-label label-up" for="event_name">Event Name</label>
+            </div>
+            <div class="input-group">
+              <input class="floating-input" id="event_date" placeholder=" " type="date" value="2026-11-15"/>
+              <label class="floating-label label-up" for="event_date">Event Date</label>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="input-group">
+              <input class="floating-input" id="venue" placeholder=" " type="text" value="Grand Auditorium, West Wing"/>
+              <label class="floating-label label-up" for="venue">Venue Location</label>
+            </div>
+            <div class="input-group select-group">
+              <select class="floating-input" id="category">
+                <option>Academic</option>
+                <option selected>Symposium</option>
+                <option>Workshop</option>
+                <option>Social</option>
+              </select>
+              <label class="floating-label label-up" for="category">Category</label>
+            </div>
+          </div>
+          <div class="input-group">
+            <textarea class="floating-input" id="description" placeholder=" " rows="3">Join the brightest minds for a two-day deep dive into emerging technologies, featuring keynote speakers from industry leaders.</textarea>
+            <label class="floating-label label-up" for="description">Event Description</label>
+          </div>
+          <div class="event-config-save">
+            <button class="btn-primary" type="submit">
+              <span class="material-symbols-outlined">save</span>
+              Save Changes
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Event Preview -->
+      <div class="event-preview-col">
+        <div class="card event-preview-card">
+          <div class="event-preview-img" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCXRoP-4ZCmq9N4fr_jixT7YoVBgPAkf8e3a1gxaW2tCV-oRhRQFgHpQ1yIpqIt79LDHOd1Vkm-2sQPmTpPQOOF5NpODiFCDzQm3H_U8PkWKT0WvwlzZUHiSxVI7JvrScvkN6qL_nQRn2IQC8-ekE9mp9SRW7yP6zq6a6qzQXekEJ1fbmQU805gP2UoWRTEC6D2HV3ecjafzsSxJ-PjIO1iVIQB1IGB3EzfFuPc5J6uTonUX8EyKqvUwwbEwVcpBwIKygdO16SJug')"></div>
+          <div class="event-preview-body">
+            <p class="preview-label">Live Preview</p>
+            <p class="preview-name">Annual Tech Symposium 2026</p>
+            <div class="preview-meta">
+              <span><span class="material-symbols-outlined">calendar_today</span>Nov 15, 2026 • 09:00 AM</span>
+              <span><span class="material-symbols-outlined">location_on</span>Grand Auditorium, West Wing</span>
+            </div>
+            <div class="preview-footer">
+              <span class="preview-capacity">Capacity: 500</span>
+              <span class="preview-registered">342 Registered</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card quick-stats-card">
+          <h4 class="quick-stats-title">Quick Stats</h4>
+          <div class="quick-stat-row">
+            <span>Conversion Rate</span>
+            <span class="text-secondary font-bold">68%</span>
+          </div>
+          <div class="progress-bar-wrap">
+            <div class="progress-bar"><div class="progress-fill" style="width:68%;background:var(--secondary)"></div></div>
+          </div>
+          <div class="quick-stat-row">
+            <span>Waitlist</span>
+            <span class="text-tertiary font-bold">12 Users</span>
+          </div>
+          <div class="progress-bar-wrap">
+            <div class="progress-bar"><div class="progress-fill" style="width:20%;background:var(--tertiary)"></div></div>
+          </div>
+          <div class="quick-stat-row">
+            <span>Avg. Rating</span>
+            <span class="text-primary font-bold">4.8 / 5</span>
+          </div>
+          <div class="progress-bar-wrap">
+            <div class="progress-bar"><div class="progress-fill" style="width:96%;background:var(--primary)"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<!-- Create Event Modal -->
+<div class="modal-overlay" id="createEventModal">
+  <div class="modal-card">
+    <div class="modal-header">
+      <h3>Create New Event</h3>
+      <button class="modal-close" id="modalClose"><span class="material-symbols-outlined">close</span></button>
+    </div>
+    <form class="modal-form" id="newEventForm">
+      <div class="input-group">
+        <input class="floating-input" id="new_event_name" placeholder=" " type="text"/>
+        <label class="floating-label" for="new_event_name">Event Name</label>
+      </div>
+      <div class="form-row">
+        <div class="input-group">
+          <input class="floating-input" id="new_event_date" placeholder=" " type="date"/>
+          <label class="floating-label" for="new_event_date">Event Date</label>
+        </div>
+        <div class="input-group">
+          <input class="floating-input" id="new_event_capacity" placeholder=" " type="number"/>
+          <label class="floating-label" for="new_event_capacity">Capacity</label>
+        </div>
+      </div>
+      <div class="input-group">
+        <input class="floating-input" id="new_venue" placeholder=" " type="text"/>
+        <label class="floating-label" for="new_venue">Venue</label>
+      </div>
+      <div class="input-group">
+        <textarea class="floating-input" id="new_desc" placeholder=" " rows="3"></textarea>
+        <label class="floating-label" for="new_desc">Description</label>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-ghost" type="button" id="modalCancel">Cancel</button>
+        <button class="btn-primary" type="submit">Create Event</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.9.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.9.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/main.js"></script>
+<script src="js/admin-dashboard.js"></script>
+</body>
+</html>
